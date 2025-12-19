@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+build/
+dist/
+develop-eggs/
+.installed.cfg
+
+
+# 笔记本
+.ipynb_checkpoints/
+
+# 日志
+logs/
+*.log
+
+# 环境变量
+.env
+.env.*
+!.env.example
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+#权重
+weights/
+raw_record/
+
+#临时代码
+draw.py
+draw2.py
+draw3.py
+duibi.py
+get-pip.py
+preraw.py

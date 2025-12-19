@@ -1,0 +1,1 @@
+/home/hyy/Downloads/event_drone/.venv/bin/python /home/hyy/Downloads/event_drone/open_solve/main_recoder.py
